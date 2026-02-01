@@ -36,7 +36,7 @@ resource "aws_instance" "gitops_ec2" {
 
   tags = {
 
-    Name = "GitOps-Fresh-EC2"
+    Name = "GitOps-Fresh-EC2-1"
 
   }
 
